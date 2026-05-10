@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Show | WNHU</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <!-- Top Left Title + Menu -->
+  <headMaster>
+    <div class="headMaster">
+      <div id="wnhu-logo-menu">
+        <img src="static\wnhu.png">
+      </div>
+      <span style="font-size:30px;cursor:pointer" style="font-size: 30px;" onclick="openNav()">&#9776; Menu</span>
+    </div>
+  </headMaster>
+</head>
+<body>
+  <!-- Start of Side Nav-->
+  <div id="sideNav" class = "sidenav">  
+    <section class="nav-header">
+      <a href="javascript:void(0)" class="closebtn" style="font-size: 30px;" onclick="closeNav()">&times;</a>
+        <h3>WNHU 88.7</h3>
+      <a href="/login" class="login-link">Login</a>
+      </section>
+      <a href = "/" class="nav-link">Home</a>
+      <a href = "/schedule" class="nav-link">Schedule</a>
+      <a href = "/show"class="nav-link">Get a show!</a>
+      <a href = "/contact"class="nav-link">Contact Us</a>
+      <a href = "/player"class="nav-link">Song Info</a>
+      <div class="social-icons">
+        <a href = "https://www.instagram.com/88.7wnhu/" class="nav-link" > 
+          <img alt="instagram" src="static\Assets\instagram_icon.svg" width="25" height="25"> 
+        </a>
+        <a href = "https://www.facebook.com/wnhu887/" class="nav-link" > 
+          <img alt="facebook" src="static\Assets\facebook_icon.svg" width="25" height="25"> 
+        </a>
+      </div>
+    </div>
+    <!-- End of Side Nav-->
+    <div class="page-content">
+      <div id="wnhu-logo-2">
+        <img src="{{ url_for('static', filename='wnhu.png') }}">
+      </div>
+      <div class="web-header">
+        <h2>Apply to be featured on WNHU 88.7</h2>
+      </div>
+      <div class="info">
+        <p>
+            We are looking for talented groups or individuals who would like to play
+            live on our radio station! To be featured on the radio station, please click the
+            icon below and fill out the form.
+        </p>
+        <div id="globe">
+          <a href = "https://docs.google.com/forms/d/e/1FAIpQLSeBFIzd_fq9BYpQf9hih_116JKpCr7FrCeXUiLqUjKFGLlFbg/viewform?usp=header" class="nav-link" > 
+            <img alt="instagram" src="static\Assets\globe_icon.svg" width="25" height="25"> 
+          </a>
+        </div>
+      </div>
+    </div>
+    <div id="player-container"></div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+      <footer>
+    <div>
+      <a href="https://publicfiles.fcc.gov/fm-profile/WNHU"> © 2025 88.7 WNHU. All rights reserved. Click here for FCC Online Public File. Click here for FCC EEO Public reports.</a>
+    </div>
+  </footer>
+</body>
+</html>

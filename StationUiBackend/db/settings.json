@@ -1,0 +1,134 @@
+{
+  "icecast_url": "https://wnhu-stream1.newhaven.edu:8051/stationengine",
+  "user_group_state": {
+    "groups": [
+      {
+        "id": 1,
+        "name": "Administrators",
+        "can_access_dashboard": true,
+        "can_manage_users": true,
+        "can_manage_groups": true,
+        "can_view_media_library": true,
+        "can_upload_media_library": true,
+        "can_delete_media_library": true,
+        "can_edit_schedule": true,
+        "can_view_analytics": true,
+        "can_manage_system_settings": true
+      },
+      {
+        "id": 2,
+        "name": "Programming",
+        "can_access_dashboard": true,
+        "can_manage_users": false,
+        "can_manage_groups": false,
+        "can_view_media_library": true,
+        "can_upload_media_library": false,
+        "can_delete_media_library": false,
+        "can_edit_schedule": true,
+        "can_view_analytics": true,
+        "can_manage_system_settings": false
+      },
+      {
+        "id": 3,
+        "name": "Newsroom",
+        "can_access_dashboard": true,
+        "can_manage_users": false,
+        "can_manage_groups": false,
+        "can_view_media_library": true,
+        "can_upload_media_library": true,
+        "can_delete_media_library": false,
+        "can_edit_schedule": true,
+        "can_view_analytics": true,
+        "can_manage_system_settings": false
+      },
+      {
+        "id": 4,
+        "name": "Volunteers",
+        "can_access_dashboard": true,
+        "can_manage_users": false,
+        "can_manage_groups": false,
+        "can_view_media_library": false,
+        "can_upload_media_library": false,
+        "can_delete_media_library": false,
+        "can_edit_schedule": false,
+        "can_view_analytics": false,
+        "can_manage_system_settings": false
+      },
+      {
+        "id": 5,
+        "name": "Old Group",
+        "can_access_dashboard": false,
+        "can_manage_users": false,
+        "can_manage_groups": false,
+        "can_view_media_library": false,
+        "can_upload_media_library": false,
+        "can_delete_media_library": false,
+        "can_edit_schedule": false,
+        "can_view_analytics": false,
+        "can_manage_system_settings": false
+      },
+      {
+        "id": 7,
+        "name": "C++ Gang",
+        "can_access_dashboard": true,
+        "can_manage_users": true,
+        "can_manage_groups": true,
+        "can_view_media_library": true,
+        "can_upload_media_library": true,
+        "can_delete_media_library": true,
+        "can_edit_schedule": true,
+        "can_view_analytics": true,
+        "can_manage_system_settings": true
+      },
+      {
+        "id": 8,
+        "name": "Rust Chuds",
+        "can_access_dashboard": false,
+        "can_manage_users": false,
+        "can_manage_groups": false,
+        "can_view_media_library": false,
+        "can_upload_media_library": false,
+        "can_delete_media_library": false,
+        "can_edit_schedule": false,
+        "can_view_analytics": false,
+        "can_manage_system_settings": false
+      },
+      {
+        "id": 10,
+        "name": "Zig Normies",
+        "can_access_dashboard": false,
+        "can_manage_users": false,
+        "can_manage_groups": false,
+        "can_view_media_library": true,
+        "can_upload_media_library": false,
+        "can_delete_media_library": true,
+        "can_edit_schedule": false,
+        "can_view_analytics": false,
+        "can_manage_system_settings": true
+      }
+    ],
+    "users": [
+      {
+        "email": "mgorn1@unh.newhaven.edu",
+        "display_name": "Michael Gorney",
+        "status": "Active",
+        "groups": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "schedule_sets_by_block_id": {
+    "10000": [
+      {
+        "title": "Bandlez - Hip Hop Tech-Disciple"
+      }
+    ],
+    "1001": [
+      {
+        "title": "Linked Winters - made this for my class assignment-Unknown Artist"
+      }
+    ]
+  }
+}

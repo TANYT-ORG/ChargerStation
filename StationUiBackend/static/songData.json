@@ -1,0 +1,45 @@
+{
+    "songs": [
+      {
+        "id":0,
+        "song": "Chemtrails over the Country Club",
+        "artist": "Lana Del Rey",
+        "album": "Chemtrails over the Country Club",
+        "genre": "Alternative",
+        "releaseData": 2023,
+        "duration": 255,
+        "imageURL": "https://images.genius.com/b3b07a5cec0f41513edc96a84951d6e6.979x979x1.jpg"
+      },
+      {
+        "id": 1,
+        "title": "Let the Light In",
+        "artist": "Lana Del Rey",
+        "album": "Did You Know That There's a Tunnel Under Ocean Blvd",
+        "genre": "Alternative",
+        "releaseData": 2023,
+        "duration": 255,
+        "imageURL": "https://images.genius.com/b3b07a5cec0f41513edc96a84951d6e6.979x979x1.jpg"
+      },
+      {
+        "id": 2,
+        "title": "Chemtrails over the Country Club",
+        "artist": "Lana Del Rey",
+        "album": "Chemtrails over the Country Club",
+        "genre": "Alternative",
+        "releaseData": 2023,
+        "duration": 255,
+        "imageURL": "https://images.genius.com/b3b07a5cec0f41513edc96a84951d6e6.979x979x1.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Coming Clean",
+        "artist": "Searows",
+        "album": "Guard Dog",
+        "genre": "Alternative",
+        "releaseData": 22,
+        "duration": 255,
+        "imageURL": "https://images.genius.com/b3b07a5cec0f41513edc96a84951d6e6.979x979x1.jpg"
+      }
+    ]
+  }
+  

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Home | WNHU</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <!-- Top Left Title + Menu -->
+  <headMaster>
+    <div class="headMaster">
+      <div id="wnhu-logo-menu">
+        <img src="static\wnhu.png">
+      </div>
+      <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Menu</span>
+    </div>
+  </headMaster>
+</head>
+<body> 
+  <!-- Start of Side Nav-->
+  <div id="sideNav" class = "sidenav">  
+    <section class="nav-header">
+      <a href="javascript:void(0)" class="closebtn" style="font-size: 30px;" onclick="closeNav()">&times;</a>
+        <h3>WNHU 88.7</h3>
+      <a href="/login" class="login-link">Login</a>
+      </section>
+      <a href = "/" class="nav-link">Home</a>
+      <a href = "/schedule" class="nav-link">Schedule</a>
+      <a href = "/show"class="nav-link">Get a show!</a>
+      <a href = "/contact"class="nav-link">Contact Us</a>
+      <a href = "/player"class="nav-link">Song Info</a>
+      <div class="social-icons">
+        <a href = "https://www.instagram.com/88.7wnhu/" class="nav-link" > 
+          <img alt="instagram" src="static\Assets\instagram_icon.svg" width="25" height="25"> 
+        </a>
+        <a href = "https://www.facebook.com/wnhu887/" class="nav-link" > 
+          <img alt="facebook" src="static\Assets\facebook_icon.svg" width="25" height="25"> 
+        </a>
+      </div>
+    </div>
+    <!-- End of Side Nav-->
+    <div class = "page-content"> 
+      <div id="wnhu-logo-2"></div>
+    <div class = "web-header">
+      <h2> Playing the Music <i>We</i> Love </h2>
+    </div>
+    <div class = "info">
+      <p>WNHU is the University of New Haven's award-winning radio station, broadcasting at 88.7 FM. </p>
+      <p>The station was founded as a student club in 1973, and features an eclectic mix of music and conversation from over 100 volunteer student and community DJs. </p>
+      <p> Our state of the art facilities are located in the Lois Evalyn Bergami Broadcast Media Center at 46 Ruden Street. </p>
+      <p>It include production space for live and recorded programming, a server room, student offices and a staff lounge. </p>
+      <p>WNHU is managed by long time Connecticut radio personality Bruce Barber, who co-hosted the popular "Smith and Barber the Morning Show" on WPLR from 1985 to 2003, and is currently the evening host on WNPR. (Bruce produces his WNPR station breaks in WNHU’s Studio B.)</p>
+    </div>
+  </div>
+    <!-- contains player at the bottom of the page-->
+    <div id="player-container"></div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <footer>
+      <div>
+        <a href="https://publicfiles.fcc.gov/fm-profile/WNHU"> © 2025 88.7 WNHU. All rights reserved. Click here for FCC Online Public File. Click here for FCC EEO Public reports.</a>
+      </div>
+    </footer>
+  </body>
+  </html>

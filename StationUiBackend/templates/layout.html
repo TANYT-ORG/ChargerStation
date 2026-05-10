@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>{{ page_title or "WNHU" }}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+    <!-- menu button / logo -->
+    <div class="headMaster">
+        <div id="wnhu-logo-menu">
+            <img src="{{ url_for('static', filename='wnhu.png') }}">
+        </div>
+        <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Menu</span>
+    </div>
+
+    <!-- sidebar -->
+    <div id="sideNav" class="sidenav">
+        <section class="nav-header">
+            <a href="javascript:void(0)" class="closebtn" style="font-size: 30px;" onclick="closeNav()">&times;</a>
+            <h3>WNHU 88.7</h3>
+            <a href="/login" class="login-link">Login</a>
+        </section>
+
+        <a href="/" class="nav-link route-link">Home</a>
+        <a href="/schedule" class="nav-link route-link">Schedule</a>
+        <a href="/show" class="nav-link route-link">Get a show!</a>
+        <a href="/contact" class="nav-link route-link">Contact Us</a>
+        <!-- <a href="/player" class="nav-link route-link">Song Info</a>  dont need this page anymore -->
+
+        <div class="social-icons">
+            <a href="https://www.instagram.com/88.7wnhu/" class="nav-link">
+                <img alt="instagram" src="{{ url_for('static', filename='Assets/instagram_icon.svg') }}" width="25" height="25">
+            </a>
+            <a href="https://www.facebook.com/wnhu887/" class="nav-link">
+                <img alt="facebook" src="{{ url_for('static', filename='Assets/facebook_icon.svg') }}" width="25" height="25">
+            </a>
+        </div>
+    </div>
+
+    <!-- this area changes -->
+    <div id="page-content" class="page-content">
+        {% include initial_content %}
+    </div>
+
+    <!-- persistent player -->
+    <div id="player-shell">
+        {% include 'player-fragment.html' %}
+    </div>
+
+    <footer>
+        <div>
+            <a href="https://publicfiles.fcc.gov/fm-profile/WNHU">
+                © 2025 88.7 WNHU. All rights reserved. Click here for FCC Online Public File. Click here for FCC EEO Public reports.
+            </a>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='navigation.js') }}"></script>
+</body>
+</html>

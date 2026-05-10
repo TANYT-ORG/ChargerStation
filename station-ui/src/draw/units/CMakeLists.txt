@@ -1,0 +1,18 @@
+target_sources(station-ui PRIVATE
+	"Blit.cxx"
+    "Circle.cxx"
+	"Drawing.cxx"
+    "Ellipse.cxx"
+	"Image.cxx"
+	"Line.cxx"
+    "Mesh.cxx"
+    "Rect.cxx"
+    "RectRounded.cxx"
+	"ShapeVertex.cxx"
+	"Text.cxx"
+	"TextHeight.cxx"
+	"TextSize.cxx"
+	"TextWidth.cxx"
+	"TextWrapped.cxx"
+	"TextWrapRegion.cxx"
+)

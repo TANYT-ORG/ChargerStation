@@ -1,0 +1,76 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo
+/.idea
+.DS_Store
+/src/platform/android/android-project/app/.cxx
+/src/platform/android/android-project/app/build
+/src/platform/android/android-project/.idea
+/src/platform/android/android-project/.gradle
+src/platform/android/android-project/local.properties
+/src/platform/android/android-project/.idea
+/src/platform/android/android-project/build
+*.hpp~
+/src/platform/web/build-web
+/build-linux
+/android_shell/.gradle
+/android_shell/.idea
+/android_shell/app/.cxx
+/android_shell/app/build
+/android_shell/build
+android_shell/local.properties
+/.vs
+/out
+*.sc~
+/gui-build
+src/platform/web/.gdb_history
+/src/draw/.idea
+/src/draw/units/.idea
+/hwtemp
+.zig-cache
+/zig-out
+.DS_Store
+/zdbg
+/cmake-build-debug
+/tests/web/api/__pycache__
+/build-*-*
+/src/platform/web/build-rel
+/build

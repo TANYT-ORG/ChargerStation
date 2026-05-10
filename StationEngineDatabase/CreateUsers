@@ -1,0 +1,48 @@
+USE radio_db;
+
+CREATE USER IF NOT EXISTS 'srv_library_conn'@'localhost'
+IDENTIFIED BY 'xt4l4ct1um';
+
+-- =========================
+-- CORE LIBRARY
+-- =========================
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.Song TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.SongFile TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.Tags TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.TagEntry TO 'srv_library_conn'@'localhost';
+
+-- =========================
+-- PLAYLISTS / SHOWS
+-- =========================
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.Playlist TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.PlaylistEntry TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.Shows TO 'srv_library_conn'@'localhost';
+
+-- =========================
+-- RADIO ENGINE 
+-- =========================
+GRANT SELECT, INSERT, UPDATE, DELETE, DROP
+ON radio_db.PlaybackQueue TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.PlaybackQueueArchive TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON radio_db.StationMedia TO 'srv_library_conn'@'localhost';
+
+GRANT SELECT
+ON radio_db.GenreSchedule TO 'srv_library_conn'@'localhost';
+
+FLUSH PRIVILEGES;

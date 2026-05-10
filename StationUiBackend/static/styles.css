@@ -1,0 +1,556 @@
+/* I forgot what this one is */
+.sidenavLogin {
+  height: 100vh;
+  position: fixed;
+  width: 0;               /* Please keep width 0. This will change to 300px when user clicks "Menu" button. - William C */
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: rgb(21, 7, 7); 
+  overflow-x: hidden;
+  transition: 0.2s;
+  padding-top: 60px;
+}
+/* This is the side nav on the left when click menu */
+.sidenav {
+  position: fixed;
+  width: 0;               /* Please keep width 0. This will change to 300px when user clicks "Menu" button. - William C */
+  z-index: 1;
+  top: 0; 
+  left: 0;
+  padding-top: 60px;
+  bottom: 20%;
+  background-color: rgb(21, 7, 7); /* To distinguish between menu and page*/
+  overflow-x: hidden;
+  transition: 0.2s;       /* Speed of opening transition */
+}
+/* This is specifically the social media icons */
+.social-icons {
+  display: flex;
+  gap: 10px;
+  padding: 10px 50px;
+}
+
+.social-icons .nav-link {
+  display: inline-flex;
+  width: auto;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+}
+/* This is for the queue when you click onto the song's title */
+.queueNav{
+  position: fixed;        /* So it is always in the same place on the screen */
+  height: 0;              /* Please keep height 0. This will change to 300px when user clicks "Menu" button. - William C */
+  width: auto;            /* Changes with screen size */
+  z-index: 1;
+  padding-top: 0%;
+  padding-left: 2%;
+  padding-right: 2%;
+  bottom: 20%; /* Bottom anchor to start at the top of the menu */
+  left: 25%;
+  right: 25%;
+  background-color: rgb(21, 7, 7); 
+  overflow-x: hidden;
+  transition: 0.2s;
+}
+/* This is for the top left corner of every page */
+.headMaster {
+  position: fixed;
+  margin: 0;
+  padding-top: 1%;
+  padding-left: 2%;
+  color: white;
+  font-family: "Zalando Sans Expanded", sans-serif;
+}
+#wnhu-logo-menu img {
+  width: 60px;
+  height: 50px;
+  padding-right: 20px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: logoFadeUp 0s ease-out forwards;
+}
+
+.nav-header {
+  display: flex;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 30px;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  color: white;
+}
+
+.login-link {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  transition: 0.5s;
+}
+
+.nav-link {
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 30px;
+  text-decoration: none;
+  color: white;
+  display: block;
+  transition: 0.5s;
+  font-size: 22px
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+.sidenav a:hover {
+  color: #aa0000;
+}
+/* Body section editing */
+body {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  /* Padding-bottom extends the page, this is for the contact page but extends everything */
+  padding-bottom: 10%;   
+  margin: 0;
+  overflow-x: hidden;
+  background: black url(background.png) no-repeat fixed center center / cover;
+  color:white
+}
+footer {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  margin: 0;
+  padding: 20px 0;
+  text-align: center;
+  color: white;
+}
+
+
+#music-bar {
+position: fixed;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 20%;
+background: rgba(109, 49, 49, 0.227);
+display: flex;
+align-items: center;
+padding: 20px;
+padding-bottom: 20px;
+box-sizing: border-box;
+color: white;
+z-index: 100;
+backdrop-filter: blur(6px);  
+}
+.next-song { 
+width: 100%; 
+height: 160px; 
+background: rgba(21, 7, 7); 
+backdrop-filter: blur(10px); 
+-webkit-backdrop-filter: blur(10px); 
+display: flex; 
+align-items: center; 
+padding: 15px; 
+box-sizing: border-box; 
+color: white; gap: 15px; 
+}
+
+.queued-wrapper { 
+position: fixed; 
+font-size: 17px;
+bottom: 110px;  
+padding-bottom: 40px;
+left: 50%; 
+transform: translateX(-50%); 
+width: 60%; 
+display: flex; 
+flex-direction: column; 
+z-index: 9999; 
+}
+
+#wnhu-logo {
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+}
+
+#wnhu-logo img {
+width: 275px;
+height: 225px;
+padding-right: 20px;
+padding-top: 30px;
+
+opacity: 0;
+transform: translateY(20px);
+animation: logoFadeUp 1.2s ease-out forwards;
+}
+
+#wnhu-logo-2 img {
+width: 350px;
+height: 320px;
+padding-right: 20px;
+padding-top: 50px;
+opacity: 0;
+transform: translateY(20px);
+animation: logoFadeUp 1.2s ease-out forwards;
+}
+
+#wnhu-logo-3 img {
+width: 320px;
+height: 250px;
+padding-right: 20px;
+opacity: 0;
+transform: translateY(20px);
+animation: logoFadeUp 1.2s ease-out forwards;
+}
+
+@keyframes logoFadeUp {
+to {
+  opacity: 1;
+  transform: translateY(0);
+}
+}
+
+#next-song-icon img{
+width: 100px;
+padding-right: 20px;
+height: 100px;
+object-fit: cover;
+
+}
+
+#music-icon img {
+width: 90px;
+padding-right: 1%;
+padding-left: 1%;
+height: 90px;
+object-fit: cover;
+}
+
+#music-title {
+margin-left: 15px;
+color: #e0e0e0;
+}
+
+#music-title a{
+cursor: pointer;
+color: #e0e0e0;
+text-decoration: none;
+}
+
+#music-title a {
+text-decoration: none;
+color: inherit;
+font-size: 1.2rem;
+}
+
+#music-title a:hover {
+color: #a80404;
+transition: 0.5s;
+}
+
+
+#music-title #artist {
+font-size: 1rem;
+}
+
+#progress-bar {
+flex: 1;
+height: 4px;
+background: rgba(255, 255, 255, 0.3);
+margin: 0 20px;
+border-radius: 2px;
+position: relative;
+}
+
+#circle {
+position: absolute;
+top: -6px;
+left: 0;
+color: white;
+font-size: 0.7rem;
+}
+#play-buttons {
+font-size: 3rem;
+color: white;
+padding-top: 1%;
+cursor: pointer;
+display: flex;
+justify-content: center;  
+align-items: center;  
+}
+
+#play-buttons.paused {
+font-size: 3rem;
+color: white;
+padding-top: 1%;
+cursor: pointer;
+display: flex;
+justify-content: center;  
+align-items: center;     
+}
+
+#thumbs-up-and-down {
+cursor: pointer;
+padding-left: 10%;
+padding-right: 5%;
+font-size: 2rem;
+}
+
+#globe {
+cursor: pointer;
+padding-right: 20px;
+font-size: 1.7rem;
+}
+
+#bruce img {
+width: 50%;
+height: 80%;
+max-width: 500px;
+height: auto; 
+border-radius: 8px; 
+}
+
+.back-button {
+font-size:  20px;
+padding-left: 40px;
+padding-top: 40px;
+}
+
+.back-button :hover{
+color: #a80404;
+transition: 0.5s;
+}
+
+.profile-content { 
+padding-top: 10%;
+text-align: center; 
+font-family: "Zalando Sans Expanded", sans-serif;
+font-optical-sizing: auto;
+font-style: normal;
+display: flex; 
+flex-direction: column; 
+align-items: center;
+justify-content: center;
+}
+
+#profile-setup { 
+flex-direction: column; 
+gap: 25px; 
+width: 100%; 
+max-width: 450px; 
+margin: 0 auto; 
+}
+
+.page-content { 
+margin-left: 100px;
+margin-right: 100px;
+padding: 20px;
+text-align: center; 
+font-family: "Zalando Sans Expanded", sans-serif;
+font-optical-sizing: auto;
+font-style: normal;
+display: flex; 
+flex-direction: column; 
+align-items: center;
+}
+
+#student {
+width: 100%; 
+padding: 14px 18px; 
+border-radius: 12px; 
+border: none; 
+background: rgba(255, 255, 255, 0.15); 
+backdrop-filter: blur(6px); 
+color: #e0e0e0;    
+display: flex;
+font-size: 16px; 
+font-family: "Zalando Sans Expanded", sans-serif;
+margin-bottom: 10px; 
+box-sizing: border-box;
+}
+
+#gender, #age, #submit {
+width: 100%; 
+padding: 14px 18px; 
+border-radius: 12px; 
+border: none; 
+background: rgba(255, 255, 255, 0.15);
+font-family: "Zalando Sans Expanded", sans-serif; 
+backdrop-filter: blur(6px); 
+color: #e0e0e0;    
+font-size: 16px; 
+margin-bottom: 10px; 
+box-sizing: border-box;
+}
+
+.input-box { 
+width: 100%; 
+padding: 14px 18px; 
+border-radius: 12px; 
+font-family: "Zalando Sans Expanded", sans-serif;
+border: none; 
+background: rgba(255, 255, 255, 0.15); 
+backdrop-filter: blur(6px); 
+color: #e0e0e0;    
+font-size: 16px; 
+margin-bottom: 10px; 
+box-sizing: border-box;
+}
+
+.web-header {
+padding-bottom: 5px;
+}
+ 
+
+
+@media (max-width: px) {
+  #music-bar {
+      height: 70px;
+      padding: 0 10px;
+  }
+
+  #music-icon img {
+      width: 45px;
+      height: 45px;
+  }
+
+  #music-title {
+      font-size: 0.8rem;
+      margin-left: 10px;
+  }
+
+
+  #progress-bar {
+      margin: 0 10px;
+  }
+
+  #play-buttons {
+      font-size: 1rem;
+  }
+
+
+}
+
+
+/* Simple Schedule Demo */
+.calContainer {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 600px;
+  width: 100%;
+}
+
+.calendar {
+  background: rgba(144, 65, 65, 0.6);
+  border-radius: 4px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, .3);
+  height: 501px;
+  perspective: 1000;
+  transition: .9s;
+  transform-style: preserve-3d;
+  width: 100%;
+}
+
+
+.current-date {
+  border-bottom: 1px solid rgba(144, 65, 65, 0.6);
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 40px;
+}
+
+.current-date h1 {
+  color: #dfebed;
+  font-size: 1.4em;
+  font-weight: 300;
+}
+
+.days {
+  color: #dfebed;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  padding: 3% 3%;
+}
+
+.timeTitle{
+    color: #dfebed;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  padding: 30px 40px;
+}
+
+.schedule-body {
+  padding: 10px 20px 20px 20px;
+}
+
+.schedule-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(223, 235, 237, 0.2);
+  min-height: 50px;
+}
+
+.time-stamp {
+  width: 100px;
+  color: #dfebed;
+  font-weight: 600;
+  padding: 10px;
+  flex-shrink: 0;
+}
+
+.event-slot {
+  flex: 1;
+  color: #dfebed;
+  padding: 10px 15px;
+  margin: 5px 0;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+}
+
+/* Below is all about the song title scrolling */
+.scroll-left {
+  height: 1%;
+  width: 100px;
+  overflow: hidden;
+  position: relative;
+  white-space: nowrap;
+}
+
+.scroll-left #track {
+  display: inline-block;
+  white-space: nowrap;
+  transform: translateX(0);
+}
+.scroll-left #artist {
+  display: inline-block;
+  white-space: nowrap;
+  transform: translateX(0);
+}
+.scroll-left #track.scrolling {
+  animation: scroll-left 5s linear infinite;
+}
+.scroll-left #artist.scrolling {
+  animation: scroll-left 5s linear infinite;
+}
+
+@keyframes scroll-left {
+  0%,
+  10% {
+    transform: translateX(0);
+  }
+
+  90%,
+  100% {
+    transform: translateX(calc(0.1px - 100%));
+  }
+}

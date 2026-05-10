@@ -1,0 +1,81 @@
+<footer>
+    <audio id="audioPlayer" src="https://wnhu-stream1.newhaven.edu:8051/stationengine"></audio>
+        <div id="queueNav" class="queueNav"> 
+
+            <a href="javascript:void(0)" class="closebtn" style="font-size: 30px;" onclick="closeQueue()">&times;</a>
+
+        <div class="next-song">
+            <div id="next-song-icon">
+                <img id="queued-cover-1" alt="music-icon">
+            </div>
+            <div id="music-info">
+                <span id="queued-song-1"></span>
+                <span> - </span>
+                <span id="queued-artist-1"></span>
+            </div>
+        </div>
+
+        <div class="next-song">
+            <div id="next-song-icon">
+                <img id="queued-cover-2" alt="music-icon">
+            </div>
+            <div id="music-info">
+                <span id="queued-song-2"></span>
+                <span> - </span>
+                <span id="queued-artist-2"></span>
+            </div>
+        </div>
+
+        <div class="next-song">
+            <div id="next-song-icon">
+                <img id="queued-cover-3" alt="music-icon">
+            </div>
+            <div id="music-info">
+                <span id="queued-song-3"></span>
+                <span> - </span>
+                <span id="queued-artist-3"></span>
+            </div>
+        </div>
+        
+    </div>
+
+    <div id="music-bar">
+        <div id="music-icon">
+            <img id="artwork" alt="music-icon">
+        </div>
+        <div id="music-title">
+            <div class="scroll-left">
+                 <a id="track" onclick="openQueue()"></a>
+            </div>
+            <div class="scroll-left">
+                <a id="artist"></a>
+            </div>
+        </div>
+
+        <div id="progress-bar">
+            <div id="circle">
+                <i class="fas fa-circle"></i>
+            </div>
+
+            <div id="play-buttons">
+                <i id="playIcon" class="fas fa-play-circle"></i>
+            </div>
+        </div>
+        <div id="thumbs-up-and-down">
+            <i id="thumbUp" class="far fa-thumbs-up"
+               onclick="
+                 this.classList.replace('far', 'fas');
+                 document.getElementById('thumbDown').classList.replace('fas', 'far');
+                 sendLikedSong();
+               ">
+            </i>
+            <i id="thumbDown" class="far fa-thumbs-down"
+               onclick="
+                 this.classList.replace('far', 'fas');
+                 document.getElementById('thumbUp').classList.replace('fas', 'far');
+                 sendDislikedSong();
+               ">
+            </i>
+        </div>
+    </div>
+</footer>

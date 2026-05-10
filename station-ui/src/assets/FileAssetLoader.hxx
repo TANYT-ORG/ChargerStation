@@ -1,0 +1,24 @@
+/*
+ * (c) Michael Gorney 2025
+ * I wrote all ts br*h it's mine
+ */
+
+#pragma once
+
+#include "IAssetLoader.hxx"
+
+namespace sui {
+	struct FileAssetLoader : public IAssetLoader {
+		FileAssetLoader() = default;
+		explicit FileAssetLoader(std::filesystem::path chroot);
+		~FileAssetLoader() override = default;
+
+		std::vector<uint8_t> load(const std::filesystem::path& path, std::ios::openmode mode) const override;
+		[[nodiscard]] std::optional<std::vector<uint8_t>> loadImpl(const std::filesystem::path& path, std::ios::openmode mode) const override;
+
+		void backupLoader(std::unique_ptr<IAssetLoader>&& loader) override;
+	private:
+		std::filesystem::path mRoot;
+		std::unique_ptr<IAssetLoader> mBackupLoader;
+	};
+}

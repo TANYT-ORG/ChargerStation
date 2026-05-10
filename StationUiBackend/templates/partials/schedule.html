@@ -1,0 +1,72 @@
+<div class="calContainer">
+  <div class="calendar">
+    <div class="front">
+
+      <div class="current-date">
+        <h1>Schedule</h1>
+        <h1>WNHU 88.7</h1>
+      </div>
+
+      <div class="current-month">
+        <ul class="days">
+          <a>SUN</a>
+          <a>MON</a>
+          <a>TUE</a>
+          <a>WED</a>
+          <a>THU</a>
+          <a>FRI</a>
+          <a>SAT</a>
+        </ul>
+      </div>
+
+      <div class="schedule-body" id="schedule-body">
+        <p>Loading schedule...</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const scheduleBody = document.getElementById("schedule-body");
+
+  if (!scheduleBody) {
+    return;
+  }
+
+  scheduleBody.innerHTML = "<p>Trying to load schedule...</p>";
+
+  fetch("/api/schedule")
+    .then(response => response.json())
+    .then(data => {
+      const blocks = data.blocks || [];
+
+      scheduleBody.innerHTML = "";
+
+      if (blocks.length === 0) {
+        scheduleBody.innerHTML = "<p>No schedule blocks found.</p>";
+        return;
+      }
+
+      blocks.forEach(block => {
+        const startDate = new Date(block.start_unix * 1000);
+
+        const timeText = startDate.toLocaleTimeString([], {
+          hour: "numeric",
+          minute: "2-digit"
+        });
+
+        scheduleBody.innerHTML += `
+          <div class="schedule-row">
+            <div class="time-stamp">${timeText}</div>
+            <div class="event-slot">${block.title}</div>
+          </div>
+        `;
+      });
+    })
+    .catch(error => {
+      scheduleBody.innerHTML = "<p>Schedule could not be loaded.</p>";
+    });
+})();
+</script>

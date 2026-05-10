@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Home | WNHU</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <!-- This is the icon and menu button PLEASE DONT CHANGE - William C -->
+     <headMaster>
+      <div class="headMaster">
+        <div id="wnhu-logo-menu">
+          <img src="static\wnhu.png">
+        </div>
+        <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Menu</span>
+      </div>
+     </headMaster>
+
+  </head>
+  <body>
+      <!-- has actual routes now -->
+    <div id="sideNav" class = "sidenav">  
+      <section class="nav-header">
+        <a href="javascript:void(0)" class="closebtn" style="font-size: 30px;" onclick="closeNav()">&times;</a>
+        <h3>WNHU 88.4</h3>
+        <a href="/login" class="login-link">Login</a>
+      </section>
+      <a href = "/" class="nav-link">Home</a>
+      <a href = "/schedule" class="nav-link">Schedule</a>
+      <a href = "/show"class="nav-link">Get a show!</a>
+      <a href = "/contact"class="nav-link">Contact Us</a>
+      <a href = "/player"class="nav-link">Song Info</a>
+      <div class="social-icons">
+        <a href = "https://www.instagram.com/88.7wnhu/" class="nav-link" > 
+          <img alt="instagram" src="static\Assets\instagram_icon.svg" width="25" height="25"> 
+        </a>
+        <a href = "https://www.facebook.com/wnhu887/" class="nav-link" > 
+          <img alt="facebook" src="static\Assets\facebook_icon.svg" width="25" height="25"> 
+        </a>
+      </div>
+    </div>
+
+<div class="page-content"> 
+
+  <div class="web-header">
+      <h2>Song Info</h2>
+  </div>
+
+  <div class="info">
+      <p>View details about the currently playing song. Check out artist information, album details, and more.</p>
+  </div>
+</div>
+
+  <div id="player-container"></div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+  <footer>
+    <div>
+      <a href="https://publicfiles.fcc.gov/fm-profile/WNHU"> © 2025 88.7 WNHU. All rights reserved. Click here for FCC Online Public File. Click here for FCC EEO Public reports.</a>
+    </div>
+  </footer>
+</html>
